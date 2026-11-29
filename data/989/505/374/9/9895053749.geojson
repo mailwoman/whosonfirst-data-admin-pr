@@ -9,6 +9,20 @@
     "geom:bbox":"-65.68849,18.21968,-65.68849,18.21968",
     "geom:latitude":18.21968,
     "geom:longitude":-65.68849,
+    "gn:admin1_code":"103",
+    "gn:admin2_code":"7268142",
+    "gn:asciiname":"Esperanza",
+    "gn:country_code":"PR",
+    "gn:dem":18,
+    "gn:elevation":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":4564858,
+    "gn:latitude":18.21968,
+    "gn:longitude":-65.68849,
+    "gn:modification_date":"2015-08-03",
+    "gn:name":"Esperanza",
+    "gn:timezone":"America/Puerto_Rico",
     "iso:country":"PR",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 102080355 (Naguabo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 4564858: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/4564858"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +75,7 @@
         }
     ],
     "wof:id":9895053749,
-    "wof:lastmodified":1795735190,
+    "wof:lastmodified":1795933061,
     "wof:name":"Esperanza",
     "wof:parent_id":102080355,
     "wof:placetype":"locality",
