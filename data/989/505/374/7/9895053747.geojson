@@ -9,6 +9,20 @@
     "geom:bbox":"-65.68738,18.35106,-65.68738,18.35106",
     "geom:latitude":18.35106,
     "geom:longitude":-65.68738,
+    "gn:admin1_code":"089",
+    "gn:admin2_code":"7268530",
+    "gn:asciiname":"Boqueron",
+    "gn:country_code":"PR",
+    "gn:dem":33,
+    "gn:elevation":29,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":4562906,
+    "gn:latitude":18.35106,
+    "gn:longitude":-65.68738,
+    "gn:modification_date":"2015-08-03",
+    "gn:name":"Boquer\u00f3n",
+    "gn:timezone":"America/Puerto_Rico",
     "iso:country":"PR",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 102080339 (Luquillo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 4562906: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/4562906"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +75,7 @@
         }
     ],
     "wof:id":9895053747,
-    "wof:lastmodified":1795735190,
+    "wof:lastmodified":1795933061,
     "wof:name":"Boquer\u00f3n",
     "wof:parent_id":102080339,
     "wof:placetype":"locality",

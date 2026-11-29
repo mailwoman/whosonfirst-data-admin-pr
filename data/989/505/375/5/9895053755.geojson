@@ -9,6 +9,20 @@
     "geom:bbox":"-65.971,18.19662,-65.971,18.19662",
     "geom:latitude":18.19662,
     "geom:longitude":-65.971,
+    "gn:admin1_code":"129",
+    "gn:admin2_code":"7268457",
+    "gn:asciiname":"Santa Clara",
+    "gn:country_code":"PR",
+    "gn:dem":83,
+    "gn:elevation":82,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":4568204,
+    "gn:latitude":18.19662,
+    "gn:longitude":-65.971,
+    "gn:modification_date":"2015-08-03",
+    "gn:name":"Santa Clara",
+    "gn:timezone":"America/Puerto_Rico",
     "iso:country":"PR",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 102080309 (San Lorenzo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 4568204: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/4568204"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +75,7 @@
         }
     ],
     "wof:id":9895053755,
-    "wof:lastmodified":1795735190,
+    "wof:lastmodified":1795933061,
     "wof:name":"Santa Clara",
     "wof:parent_id":102080309,
     "wof:placetype":"locality",

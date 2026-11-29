@@ -9,6 +9,20 @@
     "geom:bbox":"-67.1374,18.28551,-67.1374,18.28551",
     "geom:latitude":18.28551,
     "geom:longitude":-67.1374,
+    "gn:admin1_code":"011",
+    "gn:admin2_code":"7268621",
+    "gn:asciiname":"San Antonio",
+    "gn:country_code":"PR",
+    "gn:dem":14,
+    "gn:elevation":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":4568071,
+    "gn:latitude":18.28551,
+    "gn:longitude":-67.1374,
+    "gn:modification_date":"2015-08-03",
+    "gn:name":"San Antonio",
+    "gn:timezone":"America/Puerto_Rico",
     "iso:country":"PR",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 102080323 (A\u00f1asco), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 4568071: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/4568071"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +75,7 @@
         }
     ],
     "wof:id":9895053753,
-    "wof:lastmodified":1795735190,
+    "wof:lastmodified":1795933061,
     "wof:name":"San Antonio",
     "wof:parent_id":102080323,
     "wof:placetype":"locality",

@@ -9,6 +9,20 @@
     "geom:bbox":"-66.106,18.26023,-66.106,18.26023",
     "geom:latitude":18.26023,
     "geom:longitude":-66.106,
+    "gn:admin1_code":"007",
+    "gn:admin2_code":"7268221",
+    "gn:asciiname":"San Antonio",
+    "gn:country_code":"PR",
+    "gn:dem":257,
+    "gn:elevation":256,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":4568070,
+    "gn:latitude":18.26023,
+    "gn:longitude":-66.106,
+    "gn:modification_date":"2015-08-03",
+    "gn:name":"San Antonio",
+    "gn:timezone":"America/Puerto_Rico",
     "iso:country":"PR",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 102080321 (Aguas Buenas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 4568070: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/4568070"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +75,7 @@
         }
     ],
     "wof:id":9895053752,
-    "wof:lastmodified":1795735190,
+    "wof:lastmodified":1795933061,
     "wof:name":"San Antonio",
     "wof:parent_id":102080321,
     "wof:placetype":"locality",
