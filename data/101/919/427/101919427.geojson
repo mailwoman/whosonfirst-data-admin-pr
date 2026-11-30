@@ -19,6 +19,13 @@
     "lbl:longitude":-66.05817,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 4568127: \"San Juan\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/4568127"
+        }
+    ],
     "mps:latitude":18.402821,
     "mps:longitude":-66.05817,
     "mz:hierarchy_label":1,
@@ -406,7 +413,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":5489690,
+        "gn:id":4568127,
         "ne:id":1159151181,
         "qs_pg:id":611081,
         "uscensus:geoid":"7276770",
@@ -440,7 +447,7 @@
         }
     ],
     "wof:id":101919427,
-    "wof:lastmodified":1794999722,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"San Juan",
     "wof:parent_id":102080441,
